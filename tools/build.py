@@ -78,6 +78,7 @@ def pidx(i): return f'{i+1:02d} / {len(P):02d}'
 
 # ----------------------------------------------------------------- HOME
 def home():
+    MARQ = '<span>' + ''.join(f'{p["date"]}<b>✦</b>' for p in P) * 3 + '</span>'
     meta = json.dumps([{'slug': p['slug'], 'date': p['date'], 'glow': p['glow'], 'side': p['side']} for p in P])
     sections = ''
     for i, p in enumerate(P):
@@ -115,8 +116,9 @@ def home():
   <div id="story">
     <section class="screen hero" id="hero">
       <p class="kicker">MLS · Niche Perfumery</p>
-      <h1><span>Every Date Holds</span><span><em>a Different</em> Identity.</span></h1>
+      <h1 data-split><span>Every Date Holds</span><span><em>a Different</em> Identity.</span></h1>
       <p class="hero-sub">Five dates. Five fragrances. One house.</p>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track">{MARQ}{MARQ}</div></div>
       <div class="scroll-cue"><span>Scroll</span><i></i></div>
     </section>
 {sections}
