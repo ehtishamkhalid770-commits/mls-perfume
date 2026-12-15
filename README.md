@@ -1,14 +1,15 @@
-# MLS — Vetiver Noir (3D scroll website)
+# MLS — Fragrance Collection (static site)
 
-Static site, koi build step nahi. Vercel par deploy:
+Koi build step nahi chahiye. Vercel par: Framework "Other", Build/Install command khali (vercel.json mein already set hai).
 
-1. vercel.com -> Add New -> Project, ya terminal mein: `npx vercel --prod` (is folder ke andar)
-2. Framework Preset: "Other". Build command aur Output directory khali chhor dein.
+## Structure
+- `index.html` — home (3D scroll story, collection, philosophy, contact)
+- `products/<date>/index.html` — 5 product pages (17-09, 08-04, 26-11, 12-06, 03-02)
+- `data/products.json` — saara copy/notes/SEO. Edit karke `python3 tools/build.py` chalayen to pages dobara ban jate hain.
+- `js/config.js` — **WhatsApp / email / Instagram yahan daalen** (order buttons chalne lagenge)
+- `js/bottles.js` — 5 bottles ke 3D models
+- `assets/products/*.png` — card images (render.html + tools/render_products.py se bante hain)
+- `CREATIVE-BRIEF.md` — brand brief, colour palettes, 25 image-generation prompts, SEO (internal, website par nahi dikhta)
 
-Local test: `npx serve .` (ES modules ki wajah se file:// se nahi chalta).
-
-Edit karne ki jaga:
-- Text: index.html
-- Colors: style.css (:root variables)
-- 3D / scroll camera positions: main.js (KF array)
-- Order button ka link: index.html mein id="cta" aur main.js ke aakhir mein
+Local test: `npx serve .`
+Deploy ke baad `sitemap.xml` / `robots.txt` mein `YOUR-DOMAIN.vercel.app` apne domain se badal dein.

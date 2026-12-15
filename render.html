@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{ "imports": { "three": "/assets/vendor/three.module.js" } }</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { makeEnv, createBottle, getLogoTex } from '/js/bottles.js';
+const q = new URLSearchParams(location.search), slug = q.get('slug'), date = slug.replace('-', '.');
+const W = 900, H = 1200;
+const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+r.setSize(W, H); r.setPixelRatio(1); r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.88; r.setClearColor(0, 0);
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene(); scene.environment = makeEnv(r);
+const cam = new THREE.PerspectiveCamera(24, W / H, 0.1, 50);
+const b = createBottle(slug, date, 3.3); b.rotation.y = parseFloat(q.get('rot') || '0.5'); scene.add(b);
+const key = new THREE.DirectionalLight(0xdfe9ff, 0.35); key.position.set(-3, 4, 5); scene.add(key);
+cam.position.set(0, 0.1, 11.5); cam.lookAt(0, 0, 0);
+await new Promise(res => { const t = getLogoTex(); const ck = () => (t.image && t.image.complete) ? res() : setTimeout(ck, 50); ck(); });
+await document.fonts.ready;
+r.render(scene, cam); r.render(scene, cam);
+window.__done = true;
+</script></body></html>

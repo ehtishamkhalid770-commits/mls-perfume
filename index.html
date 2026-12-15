@@ -2,106 +2,206 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MLS — Vetiver Noir · Eau de Parfum</title>
-<meta name="description" content="Vetiver Noir by MLS. Black pepper, vetiver and cedarwood in a faceted steel flacon.">
-<meta property="og:title" content="MLS — Vetiver Noir">
-<meta property="og:description" content="Black pepper, vetiver and cedarwood in a faceted steel flacon.">
-<meta property="og:image" content="assets/bottle.jpg">
-<link rel="icon" href="assets/logo-dark.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MLS — Every Date Holds a Different Identity | Niche Perfumery</title>
+<meta name="description" content="MLS is a niche fragrance house. Five fragrances named by date — 17.09, 08.04, 26.11, 12.06 and 03.02 — each in an architectural steel flacon.">
+<meta name="theme-color" content="#2a2e33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MLS — Every Date Holds a Different Identity | Niche Perfumery">
+<meta property="og:description" content="MLS is a niche fragrance house. Five fragrances named by date — 17.09, 08.04, 26.11, 12.06 and 03.02 — each in an architectural steel flacon.">
+<meta property="og:image" content="/assets/bottle.jpg">
+<link rel="icon" href="/assets/logo-navy.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script type="importmap">
-{ "imports": { "three": "./assets/vendor/three.module.js" } }
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script type="importmap">{ "imports": { "three": "/assets/vendor/three.module.js" } }</script>
 </head>
-<body>
-
-<div id="loader"><img src="assets/logo-white.png" alt="MLS"><span id="loader-bar"></span></div>
-
-<header class="nav">
-  <a href="#top" class="brand"><img src="assets/logo-white.png" alt="MLS"></a>
-  <nav>
-    <a href="#notes">Notes</a>
-    <a href="#flacon">Flacon</a>
-    <a href="#discover">Discover</a>
+<body class="home">
+<div id="loader"><span class="plate"><img src="/assets/logo-navy.png" alt="MLS"></span><span id="loader-bar"></span></div>
+<header class="nav" id="nav">
+  <a href="/" class="brand" aria-label="MLS home"><span class="plate"><img src="/assets/logo-navy.png" alt="MLS"></span></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="/#collection">Collection</a>
+    <a href="/#philosophy">Philosophy</a>
+    <a href="/#contact">Contact</a>
   </nav>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
+<aside class="menu" id="menu" aria-hidden="true">
+  <div class="menu-inner">
+    <p class="menu-kicker">The Collection</p>
+    <ul class="menu-products"><li><a href="/products/17-09/"><span>17.09</span><em>Dark Woody</em></a></li><li><a href="/products/08-04/"><span>08.04</span><em>Aromatic Citrus</em></a></li><li><a href="/products/26-11/"><span>26.11</span><em>Warm Oriental</em></a></li><li><a href="/products/12-06/"><span>12.06</span><em>Smoky Woody</em></a></li><li><a href="/products/03-02/"><span>03.02</span><em>Elegant Floral Gourmand</em></a></li></ul>
+    <div class="menu-foot">
+      <a href="/#collection">All fragrances</a>
+      <a href="/#philosophy">Philosophy</a>
+      <a href="/#contact">Contact</a>
+    </div>
+  </div>
+</aside>
 <div class="progress"><i id="progress-fill"></i></div>
-
-<canvas id="gl"></canvas>
-
+<div class="glow" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
 <main id="top">
   <div id="story">
-
     <section class="screen hero" id="hero">
-      <p class="kicker">MLS · Eau de Parfum</p>
-      <h1 aria-label="Vetiver Noir"><span>VETIVER</span><span>NOIR</span></h1>
-      <p class="hero-sub">Forged in silver. Worn in shadow.</p>
+      <p class="kicker">MLS · Niche Perfumery</p>
+      <h1><span>Every Date Holds</span><span><em>a Different</em> Identity.</span></h1>
+      <p class="hero-sub">Five dates. Five fragrances. One house.</p>
       <div class="scroll-cue"><span>Scroll</span><i></i></div>
     </section>
 
-    <section class="screen" id="notes">
-      <article class="panel left">
-        <span class="idx">01 — Top note</span>
-        <h2>Black Pepper</h2>
-        <p>Cracked open at the very first breath. A dry, electric spice that arrives before anything else and sets the tone for everything that follows.</p>
-      </article>
-    </section>
-
-    <section class="screen">
-      <article class="panel left">
-        <span class="idx">02 — Heart note</span>
-        <h2>Vetiver</h2>
-        <p>Cool earth, smoke and clean green grass. The backbone of the composition: mineral, grounded and endlessly elegant.</p>
-      </article>
-    </section>
-
-    <section class="screen">
-      <article class="panel right">
-        <span class="idx">03 — Base note</span>
-        <h2>Cedarwood</h2>
-        <p>Pale shavings of wood settle into the skin and stay for hours. A warm, quiet finish that lingers long after you have left the room.</p>
-      </article>
-    </section>
-
-    <section class="screen" id="flacon">
-      <article class="panel right">
-        <span class="idx">The flacon</span>
-        <h2>Cut like a <em>diamond.</em></h2>
-        <p>Brushed steel folded into a single faceted plane, with the MLS monogram engraved at its centre. Heavy in the hand. Impossible to ignore.</p>
-      </article>
-    </section>
-
-    <section class="screen final" id="discover">
-      <div class="final-inner">
-        <span class="idx">Vetiver Noir</span>
-        <h2>Wear the <em>shadow.</em></h2>
-        <ul class="pills"><li>Black Pepper</li><li>Vetiver</li><li>Cedarwood</li></ul>
-        <a class="cta" href="#" id="cta">Order now <i>→</i></a>
+    <section class="pscreen" id="p-17-09" data-i="0" data-side="left" aria-label="17.09">
+      <div class="pstick">
+        <div class="bigdate" aria-hidden="true">17.09</div>
+        <article class="pinfo left">
+          <span class="idx">01 / 05 — Dark Woody</span>
+          <h2>17.09</h2>
+          <p class="ptag">Darkness, finely cut.</p>
+          <p class="pcard">Black pepper, smoked vetiver and cedarwood in a shadow of dark amber.</p>
+          <a class="btn" href="/products/17-09/">View Fragrance <i>→</i></a>
+        </article>
       </div>
     </section>
-
+    <section class="pscreen" id="p-08-04" data-i="1" data-side="right" aria-label="08.04">
+      <div class="pstick">
+        <div class="bigdate" aria-hidden="true">08.04</div>
+        <article class="pinfo right">
+          <span class="idx">02 / 05 — Aromatic Citrus</span>
+          <h2>08.04</h2>
+          <p class="ptag">Fresh air, sharply drawn.</p>
+          <p class="pcard">Bergamot, yuzu and clary sage over white cedar and mineral musk.</p>
+          <a class="btn" href="/products/08-04/">View Fragrance <i>→</i></a>
+        </article>
+      </div>
+    </section>
+    <section class="pscreen" id="p-26-11" data-i="2" data-side="left" aria-label="26.11">
+      <div class="pstick">
+        <div class="bigdate" aria-hidden="true">26.11</div>
+        <article class="pinfo left">
+          <span class="idx">03 / 05 — Warm Oriental</span>
+          <h2>26.11</h2>
+          <p class="ptag">Slow heat, softly coiled.</p>
+          <p class="pcard">Saffron, damask rose and oud accord resting on amber and tonka.</p>
+          <a class="btn" href="/products/26-11/">View Fragrance <i>→</i></a>
+        </article>
+      </div>
+    </section>
+    <section class="pscreen" id="p-12-06" data-i="3" data-side="right" aria-label="12.06">
+      <div class="pstick">
+        <div class="bigdate" aria-hidden="true">12.06</div>
+        <article class="pinfo right">
+          <span class="idx">04 / 05 — Smoky Woody</span>
+          <h2>12.06</h2>
+          <p class="ptag">Smoke, earth, instinct.</p>
+          <p class="pcard">Cypress, smoked tea and birch tar over oakmoss, peat and sandalwood.</p>
+          <a class="btn" href="/products/12-06/">View Fragrance <i>→</i></a>
+        </article>
+      </div>
+    </section>
+    <section class="pscreen" id="p-03-02" data-i="4" data-side="left" aria-label="03.02">
+      <div class="pstick">
+        <div class="bigdate" aria-hidden="true">03.02</div>
+        <article class="pinfo left">
+          <span class="idx">05 / 05 — Elegant Floral Gourmand</span>
+          <h2>03.02</h2>
+          <p class="ptag">Grace, in proportion.</p>
+          <p class="pcard">White pear, orange blossom and creamy sandalwood with vanilla orchid.</p>
+          <a class="btn" href="/products/03-02/">View Fragrance <i>→</i></a>
+        </article>
+      </div>
+    </section>
   </div>
 
-  <section class="campaign" id="campaign">
-    <div class="campaign-img"><img src="assets/bottle.jpg" alt="MLS Vetiver Noir flacon surrounded by a chrome liquid splash, black pepper, vetiver and cedar shavings"></div>
-    <div class="campaign-copy">
-      <span class="idx">The campaign</span>
-      <h2>Liquid metal. <em>Living notes.</em></h2>
+  <section class="collection" id="collection">
+    <header class="sec-head" data-reveal>
+      <span class="idx">The Collection</span>
+      <h2>Five dates. <em>Five identities.</em></h2>
+      <p>Every fragrance is known only by its date. Choose the one that already feels like yours.</p>
+    </header>
+    <div class="grid">
+      <a class="card" href="/products/17-09/" data-reveal style="--accent:#c4ccd6;--glow:#7b8490">
+        <div class="card-img"><img src="/assets/products/17-09.png" alt="MLS 17.09 perfume flacon" loading="lazy" width="450" height="600"></div>
+        <div class="card-body">
+          <span class="idx">Dark Woody</span>
+          <h3>17.09</h3>
+          <p>Darkness, finely cut.</p>
+          <span class="link">View Fragrance <i>→</i></span>
+        </div>
+      </a>
+      <a class="card" href="/products/08-04/" data-reveal style="--accent:#b9d2ea;--glow:#6f8ba6">
+        <div class="card-img"><img src="/assets/products/08-04.png" alt="MLS 08.04 perfume flacon" loading="lazy" width="450" height="600"></div>
+        <div class="card-body">
+          <span class="idx">Aromatic Citrus</span>
+          <h3>08.04</h3>
+          <p>Fresh air, sharply drawn.</p>
+          <span class="link">View Fragrance <i>→</i></span>
+        </div>
+      </a>
+      <a class="card" href="/products/26-11/" data-reveal style="--accent:#c2d6c8;--glow:#6f8a7b">
+        <div class="card-img"><img src="/assets/products/26-11.png" alt="MLS 26.11 perfume flacon" loading="lazy" width="450" height="600"></div>
+        <div class="card-body">
+          <span class="idx">Warm Oriental</span>
+          <h3>26.11</h3>
+          <p>Slow heat, softly coiled.</p>
+          <span class="link">View Fragrance <i>→</i></span>
+        </div>
+      </a>
+      <a class="card" href="/products/12-06/" data-reveal style="--accent:#d9c3a9;--glow:#8d7a69">
+        <div class="card-img"><img src="/assets/products/12-06.png" alt="MLS 12.06 perfume flacon" loading="lazy" width="450" height="600"></div>
+        <div class="card-body">
+          <span class="idx">Smoky Woody</span>
+          <h3>12.06</h3>
+          <p>Smoke, earth, instinct.</p>
+          <span class="link">View Fragrance <i>→</i></span>
+        </div>
+      </a>
+      <a class="card" href="/products/03-02/" data-reveal style="--accent:#e6d7b8;--glow:#9b8d6e">
+        <div class="card-img"><img src="/assets/products/03-02.png" alt="MLS 03.02 perfume flacon" loading="lazy" width="450" height="600"></div>
+        <div class="card-body">
+          <span class="idx">Elegant Floral Gourmand</span>
+          <h3>03.02</h3>
+          <p>Grace, in proportion.</p>
+          <span class="link">View Fragrance <i>→</i></span>
+        </div>
+      </a>
     </div>
   </section>
 
-  <footer>
-    <img src="assets/logo-white.png" alt="MLS">
-    <p>© 2026 MLS. All rights reserved.</p>
-  </footer>
-</main>
+  <section class="philosophy" id="philosophy">
+    <div class="phil-img" data-reveal><img src="/assets/bottle.jpg" alt="MLS steel flacon with a chrome liquid splash, black pepper, vetiver and cedar shavings" loading="lazy"></div>
+    <div class="phil-copy">
+      <span class="idx" data-reveal>Philosophy</span>
+      <h2 data-reveal>A date is <em>an identity.</em></h2>
+      <p data-reveal>MLS is a niche fragrance house built on a simple idea: a date can hold a whole personality. Not a launch, not an expiry, but a moment that has already decided who you are. Each of our five fragrances takes its name from one, and its character from a quieter source of inspiration, expressed through shadow, texture and light rather than words.</p>
+      <p data-reveal>Every flacon is conceived as an architectural object: faceted, slanted, twisted, hollowed and softly curved from brushed and polished steel. They are made to be worn, and kept.</p>
+      <ul class="pillars" data-reveal>
+        <li><b>Architecture</b><span>Sculptural steel flacons, each with its own silhouette.</span></li>
+        <li><b>Restraint</b><span>Minimal, exact and unhurried. Nothing decorative.</span></li>
+        <li><b>Identity</b><span>One date, one character, one fragrance.</span></li>
+      </ul>
+    </div>
+  </section>
 
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script type="module" src="main.js"></script>
+  <section class="contact" id="contact">
+    <div class="contact-inner" data-reveal>
+      <span class="idx">Orders &amp; enquiries</span>
+      <h2>Wear the <em>date.</em></h2>
+      <p>To enquire about a fragrance, availability or private orders, get in touch.</p>
+      <div class="contact-links" data-contact-links></div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <span class="plate"><img src="/assets/logo-navy.png" alt="MLS"></span>
+  <p class="slogan">MLS — A date. A scent. An identity.</p>
+  <ul class="foot-links"><li><a href="/products/17-09/">17.09</a></li><li><a href="/products/08-04/">08.04</a></li><li><a href="/products/26-11/">26.11</a></li><li><a href="/products/12-06/">12.06</a></li><li><a href="/products/03-02/">03.02</a></li></ul>
+  <p class="copy">© 2026 MLS. All rights reserved. Fragrance compositions are creative concepts in development.</p>
+</footer>
+
+<script>window.MLS_PRODUCTS = [{"slug": "17-09", "date": "17.09", "glow": "#7b8490", "side": "left"}, {"slug": "08-04", "date": "08.04", "glow": "#6f8ba6", "side": "right"}, {"slug": "26-11", "date": "26.11", "glow": "#6f8a7b", "side": "left"}, {"slug": "12-06", "date": "12.06", "glow": "#8d7a69", "side": "right"}, {"slug": "03-02", "date": "03.02", "glow": "#9b8d6e", "side": "left"}];</script>
+<script src="/assets/vendor/gsap.min.js"></script>
+<script src="/assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="/js/home.js"></script>
 </body>
 </html>
