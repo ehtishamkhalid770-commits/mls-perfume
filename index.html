@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MLS — Vetiver Noir · Eau de Parfum</title>
+<meta name="description" content="Vetiver Noir by MLS. Black pepper, vetiver and cedarwood in a faceted steel flacon.">
+<meta property="og:title" content="MLS — Vetiver Noir">
+<meta property="og:description" content="Black pepper, vetiver and cedarwood in a faceted steel flacon.">
+<meta property="og:image" content="assets/bottle.jpg">
+<link rel="icon" href="assets/logo-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./assets/vendor/three.module.js" } }
+</script>
+</head>
+<body>
+
+<div id="loader"><img src="assets/logo-white.png" alt="MLS"><span id="loader-bar"></span></div>
+
+<header class="nav">
+  <a href="#top" class="brand"><img src="assets/logo-white.png" alt="MLS"></a>
+  <nav>
+    <a href="#notes">Notes</a>
+    <a href="#flacon">Flacon</a>
+    <a href="#discover">Discover</a>
+  </nav>
+</header>
+<div class="progress"><i id="progress-fill"></i></div>
+
+<canvas id="gl"></canvas>
+
+<main id="top">
+  <div id="story">
+
+    <section class="screen hero" id="hero">
+      <p class="kicker">MLS · Eau de Parfum</p>
+      <h1 aria-label="Vetiver Noir"><span>VETIVER</span><span>NOIR</span></h1>
+      <p class="hero-sub">Forged in silver. Worn in shadow.</p>
+      <div class="scroll-cue"><span>Scroll</span><i></i></div>
+    </section>
+
+    <section class="screen" id="notes">
+      <article class="panel left">
+        <span class="idx">01 — Top note</span>
+        <h2>Black Pepper</h2>
+        <p>Cracked open at the very first breath. A dry, electric spice that arrives before anything else and sets the tone for everything that follows.</p>
+      </article>
+    </section>
+
+    <section class="screen">
+      <article class="panel left">
+        <span class="idx">02 — Heart note</span>
+        <h2>Vetiver</h2>
+        <p>Cool earth, smoke and clean green grass. The backbone of the composition: mineral, grounded and endlessly elegant.</p>
+      </article>
+    </section>
+
+    <section class="screen">
+      <article class="panel right">
+        <span class="idx">03 — Base note</span>
+        <h2>Cedarwood</h2>
+        <p>Pale shavings of wood settle into the skin and stay for hours. A warm, quiet finish that lingers long after you have left the room.</p>
+      </article>
+    </section>
+
+    <section class="screen" id="flacon">
+      <article class="panel right">
+        <span class="idx">The flacon</span>
+        <h2>Cut like a <em>diamond.</em></h2>
+        <p>Brushed steel folded into a single faceted plane, with the MLS monogram engraved at its centre. Heavy in the hand. Impossible to ignore.</p>
+      </article>
+    </section>
+
+    <section class="screen final" id="discover">
+      <div class="final-inner">
+        <span class="idx">Vetiver Noir</span>
+        <h2>Wear the <em>shadow.</em></h2>
+        <ul class="pills"><li>Black Pepper</li><li>Vetiver</li><li>Cedarwood</li></ul>
+        <a class="cta" href="#" id="cta">Order now <i>→</i></a>
+      </div>
+    </section>
+
+  </div>
+
+  <section class="campaign" id="campaign">
+    <div class="campaign-img"><img src="assets/bottle.jpg" alt="MLS Vetiver Noir flacon surrounded by a chrome liquid splash, black pepper, vetiver and cedar shavings"></div>
+    <div class="campaign-copy">
+      <span class="idx">The campaign</span>
+      <h2>Liquid metal. <em>Living notes.</em></h2>
+    </div>
+  </section>
+
+  <footer>
+    <img src="assets/logo-white.png" alt="MLS">
+    <p>© 2026 MLS. All rights reserved.</p>
+  </footer>
+</main>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
