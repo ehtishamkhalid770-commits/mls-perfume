@@ -33,9 +33,9 @@ def head(title, desc, path, og='/assets/bottle.jpg', page=''):
 
 def nav():
     links = ''.join(f'<li><a href="/products/{p["slug"]}/"><span>{p["date"]}</span><em>{esc(p["family"])}</em></a></li>' for p in P)
-    return f'''<div id="loader"><span class="plate"><img src="/assets/logo-navy.png" alt="MLS"></span><span id="loader-bar"></span></div>
+    return f'''<div id="loader"><span class="plate"><img src="/assets/logo-white.png" alt="MLS"></span><span id="loader-bar"></span></div>
 <header class="nav" id="nav">
-  <a href="/" class="brand" aria-label="MLS home"><span class="plate"><img src="/assets/logo-navy.png" alt="MLS"></span></a>
+  <a href="/" class="brand" aria-label="MLS home"><span class="plate"><img src="/assets/logo-white.png" alt="MLS"></span></a>
   <nav class="nav-links" aria-label="Primary">
     <a href="/#collection">Collection</a>
     <a href="/#philosophy">Philosophy</a>
@@ -59,11 +59,14 @@ def nav():
 
 def footer():
     return f'''<footer class="footer">
-  <span class="plate"><img src="/assets/logo-navy.png" alt="MLS"></span>
+  <span class="plate"><img src="/assets/logo-white.png" alt="MLS"></span>
   <p class="slogan">{SLOGAN}</p>
   <ul class="foot-links">{''.join(f'<li><a href="/products/{p["slug"]}/">{p["date"]}</a></li>' for p in P)}</ul>
   <p class="copy">© 2026 MLS. All rights reserved. Fragrance compositions are creative concepts in development.</p>
 </footer>
+<div class="footer-shade" aria-hidden="true">
+  <span class="footer-shade-text">MLS</span>
+</div>
 '''
 
 def tail(script):
